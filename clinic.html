@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediCare Clinic – Book Your Appointment</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Open+Sans:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header id="header">
+        <div id="header-inner">
+            <h2 id="logo">Medi<span>Care</span> Clinic</h2>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                    <li><a href="#booking">Booking</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO BANNER -->
+        <section id="hero">
+            <h1>Your Health, Our Priority</h1>
+            <p>Book an appointment with our certified specialists quickly and easily. We are here for you every day of
+                the week.</p>
+            <a href="#booking" class="btn-hero">Book an Appointment</a>
+        </section>
+
+        <!-- DOCTORS SECTION -->
+        <section id="doctors">
+            <div class="section">
+                <h2 class="section-title">Our Doctors</h2>
+                <p class="section-sub">Meet our experienced and caring medical team</p>
+                <div id="doctors-grid">
+                    <div class="doctor-card">
+                        <img src="images/Doctor dream.jfif" alt="Dr. Sarah Ahmed" />
+                        <h3>Dr. Sarah Ahmed</h3>
+                        <p>Cardiologist</p>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="images/Prime Senior Vitality.jfif" alt="Dr. Omar Hassan" />
+                        <h3>Dr. Omar Hassan</h3>
+                        <p>General Physician</p>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="images/laparoscopic hiatal hernia repair.jfif" alt="Dr. Nour Ali" />
+                        <h3>Dr. Nour Ali</h3>
+                        <p>Dermatologist</p>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="images/karem.jfif" alt="Dr. Karim Youssef" />
+                        <h3>Dr. Karim Youssef</h3>
+                        <p>Orthopedic Surgeon</p>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="images/Dr_ Emily Carter _ New York NY.jfif" alt="Dr. Amira Salem" />
+                        <h3>Dr. Amira Salem</h3>
+                        <p>Pediatrician</p>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="images/download (1).jfif" alt="Dr. Tarek Farouk" />
+                        <h3>Dr. Tarek Farouk</h3>
+                        <p>Neurologist</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCHEDULE TABLE -->
+        <section id="schedule">
+            <div class="section">
+                <h2 class="section-title">Doctor Schedule</h2>
+                <p class="section-sub">Check available days and times before booking</p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Doctor Name</th>
+                                <th>Specialization</th>
+                                <th>Available Days</th>
+                                <th>Time</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dr. Sarah Ahmed</td>
+                                <td><span class="badge">Cardiologist</span></td>
+                                <td>Sunday, Tuesday, Thursday</td>
+                                <td>09:00 AM – 01:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Dr. Omar Hassan</td>
+                                <td><span class="badge">General Physician</span></td>
+                                <td>Saturday – Wednesday</td>
+                                <td>10:00 AM – 03:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Dr. Nour Ali</td>
+                                <td><span class="badge">Dermatologist</span></td>
+                                <td>Monday, Wednesday</td>
+                                <td>02:00 PM – 06:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Dr. Karim Youssef</td>
+                                <td><span class="badge">Orthopedic Surgeon</span></td>
+                                <td>Sunday, Monday, Tuesday</td>
+                                <td>08:00 AM – 12:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Dr. Amira Salem</td>
+                                <td><span class="badge">Pediatrician</span></td>
+                                <td>Saturday, Tuesday, Thursday</td>
+                                <td>11:00 AM – 04:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Dr. Tarek Farouk</td>
+                                <td><span class="badge">Neurologist</span></td>
+                                <td>Monday, Thursday</td>
+                                <td>01:00 PM – 05:00 PM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKING FORM-->
+        <section id="booking">
+            <div class="section">
+                <h2 class="section-title">Book an Appointment</h2>
+                <p class="section-sub">Fill in the form below and we will confirm your visit</p>
+                <div class="form-card">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="e.g. Ahmed Mohamed" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="e.g. ahmed@email.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="doctor">Select Doctor</label>
+                            <select id="doctor" name="doctor" required>
+                                <option value="" disabled selected>-- Choose a Doctor --</option>
+                                <option value="sarah">Dr. Sarah Ahmed – Cardiologist</option>
+                                <option value="omar">Dr. Omar Hassan – General Physician</option>
+                                <option value="nour">Dr. Nour Ali – Dermatologist</option>
+                                <option value="karim">Dr. Karim Youssef – Orthopedic Surgeon</option>
+                                <option value="amira">Dr. Amira Salem – Pediatrician</option>
+                                <option value="tarek">Dr. Tarek Farouk – Neurologist</option>
+                            </select>
+                        </div>
+                        <!-- <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Preferred Time Slot</label>
+                            <div class="radio-group">
+                                <div class="radio-option">
+                                    <input type="radio" id="time1" name="time" value="09:00 AM" required />
+                                    <label for="time1">09:00 AM</label>
+                                </div>
+                                <div class="radio-option">
+                                    <input type="radio" id="time2" name="time" value="11:00 AM" />
+                                    <label for="time2">11:00 AM</label>
+                                </div>
+                                <div class="radio-option">
+                                    <input type="radio" id="time3" name="time" value="01:00 PM" />
+                                    <label for="time3">01:00 PM</label>
+                                </div>
+                                <div class="radio-option">
+                                    <input type="radio" id="time4" name="time" value="03:00 PM" />
+                                    <label for="time4">03:00 PM</label>
+                                </div>
+                                <div class="radio-option">
+                                    <input type="radio" id="time5" name="time" value="05:00 PM" />
+                                    <label for="time5">05:00 PM</label>
+                                </div>
+                            </div>
+                        </div> -->
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="terms" name="terms" required />
+                                <label for="terms">I agree to the <a href="#">Terms and Conditions</a></label>
+                            </div>
+                        </div>
+                        <input type="submit" class="btn-submit" value="Confirm Appointment" />
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div id="footer-inner">
+            <div>
+                <h2>MediCare Clinic</h2>
+                <p>Providing quality healthcare<br />since 2005. Your health is<br />our mission.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#booking">Booking</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact Us</h3>
+                <p>📍 90th Street, New Cairo, Cairo, Egypt</p>
+                <p>📞 +20 01064315995</p>
+                <p>✉️ info@medicare-clinic.com</p>
+                <p>🕐 Open: Sat – Thu, 8 AM – 6 PM</p>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>&copy; 2025 MediCare Clinic. All rights reserved. | University Project</p>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Appointment Confirmed ✅</h2>
+            <p id="modalText"></p>
+            <button onclick="closeModal()">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
